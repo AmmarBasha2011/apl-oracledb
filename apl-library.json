@@ -1,0 +1,20 @@
+{
+  "name": "oracledb",
+  "package": "oracledb",
+  "version": "1.0.0",
+  "title": "مكتبة oracledb — قاعدة أوراكل للغة APL",
+  "description": "قاعدة أوراكل. كلمات عربية للغة APL تلف حزمة oracledb.",
+  "entry": "oracledb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oracledb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oracledb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oracledb"
+}
